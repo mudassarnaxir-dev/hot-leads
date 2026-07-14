@@ -1,0 +1,14 @@
+# Scored output (regenerated on each run)
+scored_leads.csv
+scored.csv
+
+# Your real lead lists -- keep private, don't commit
+leads.csv
+leads_*.csv
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

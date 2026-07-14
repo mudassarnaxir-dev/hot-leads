@@ -1,0 +1,60 @@
+{
+  "ideal_buyer": "B2B SaaS growth leaders at small-to-mid companies who own pipeline but can't fill it fast enough.",
+  "criteria": {
+    "title": {
+      "weight": 30,
+      "keywords": [
+        "head of growth",
+        "growth lead",
+        "vp marketing",
+        "vp of marketing",
+        "cmo",
+        "demand generation",
+        "demand gen",
+        "head of marketing",
+        "director of marketing"
+      ]
+    },
+    "industry": {
+      "weight": 20,
+      "keywords": [
+        "b2b saas",
+        "saas",
+        "martech",
+        "software",
+        "b2b software"
+      ]
+    },
+    "company_size": {
+      "weight": 20,
+      "min": 20,
+      "max": 200
+    },
+    "geography": {
+      "weight": 15,
+      "include": [
+        "united states",
+        "usa",
+        "us",
+        "canada",
+        "united kingdom",
+        "uk"
+      ]
+    },
+    "warm_source": {
+      "weight": 15,
+      "sources": [
+        "newsletter opt-in",
+        "lead magnet",
+        "webinar",
+        "competitor follower",
+        "demo request",
+        "referral"
+      ]
+    }
+  },
+  "thresholds": {
+    "hot": 70,
+    "warm": 45
+  }
+}
